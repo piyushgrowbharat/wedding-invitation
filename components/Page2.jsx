@@ -273,7 +273,6 @@ export default function Page2() {
 
   return (
     <section id="scratch-reveal-section">
-
       {/* Heading */}
       <div className="page2-heading text-center reveal revealed">
 

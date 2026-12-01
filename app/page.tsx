@@ -12,6 +12,8 @@ import Page5RSVP from "@/components/Page5RSVP";
 import Pagefooter from "@/components/Pagefooter";
 import PetalsAnimation from "@/components/patelsAnimation";
 import AudioButton from "@/components/AudioButton";
+import GuestMessage from "@/components/GuestMessage"
+import ThingsToKnow from "@/components/ThingsToKnow";
 
 export default function Home() {
   const [isOpened, setIsOpened] = useState(false);
@@ -73,7 +75,10 @@ export default function Home() {
           <Page2 />
           <Page3Moment />
           <Page4Ceremonies />
+          < GuestMessage />
+            <ThingsToKnow />
           <Page5RSVP />
+        
           <Pagefooter />
 
           <AudioButton
