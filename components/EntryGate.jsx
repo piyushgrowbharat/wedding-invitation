@@ -24,7 +24,7 @@ export default function EntryGate({ onOpen, onStartMusic }) {
     // Video ni length mujab time rakho (ms)
     setTimeout(() => {
       onOpen?.();
-    }, 4000);
+    }, 5000);
   };
 
   return (

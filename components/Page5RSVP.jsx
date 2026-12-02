@@ -48,16 +48,18 @@ export default function Page5RSVP() {
   </h2>
 
   <p
-    className="reveal reveal-delay-2 mt-4 revealed"
-    style={{
-      fontStyle: "italic",
-      color: "var(--text-light)",
-      fontSize: "1.1rem",
-      marginBottom: "2.5rem",
-    }}
-  >
-    A few fun questions before the big day!
-  </p>
+  className="reveal reveal-delay-2 mt-4 revealed"
+  style={{
+    display: "block",
+    fontSize: "12px",
+    letterSpacing: "5px",
+    textTransform: "uppercase",
+    color: "var(--gold)",
+    marginBottom: "2.5rem",
+  }}
+>
+  A few fun questions before the big day!
+</p>
 </div>
 
       <form

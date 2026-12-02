@@ -14,8 +14,9 @@ export default function PetalsAnimation() {
     if (!ctx) return;
 
     let animationId;
-    let petals = [];
+    let petals = []; // store all petals
 
+    //petals all colors
     const COLORS = [
       "#D4806A",
       "#E8C07A",
@@ -25,8 +26,9 @@ export default function PetalsAnimation() {
       "#F5E4C0",
     ];
 
-    const COUNT = window.innerWidth < 600 ? 22 : 40;
+    const COUNT = window.innerWidth < 600 ? 22 : 40; 
 
+    //automatically adjects screen height and width
     function resize() {
       canvas.width = window.innerWidth;
       canvas.height = window.innerHeight;
@@ -38,22 +40,23 @@ export default function PetalsAnimation() {
       }
 
       reset(initial = false) {
-        this.x = Math.random() * canvas.width;
-        this.y = initial
+        this.x = Math.random() * canvas.width; //horizontal position.
+        this.y = initial                       //vertical position.
           ? Math.random() * canvas.height
           : -20;
-        this.r = Math.random() * 5 + 3;
-        this.vx = Math.random() * 0.8 - 0.4;
-        this.vy = Math.random() * 1.2 + 0.5;
-        this.rotation = Math.random() * Math.PI * 2;
-        this.drot = Math.random() * 0.02 - 0.01;
+        this.r = Math.random() * 5 + 3;         // size of patels
+        this.vx = Math.random() * 0.8 - 0.4;    //Horizontal Speed
+        this.vy = Math.random() * 1.2 + 0.5;    //Vertical Speed
+        
+        this.rotation = Math.random() * Math.PI * 2;  //starting rotation 180 digree
+        this.drot = Math.random() * 0.02 - 0.01;      //patels rotation
         this.color =
-          COLORS[Math.floor(Math.random() * COLORS.length)];
+          COLORS[Math.floor(Math.random() * COLORS.length)]; //choose color
         this.alpha = Math.random() * 0.5 + 0.3;
       }
-
+//petals movement
       update() {
-        this.x += this.vx + Math.sin(this.y * 0.01) * 0.4;
+        this.x += this.vx + Math.sin(this.y * 0.01) * 0.4;  
         this.y += this.vy;
         this.rotation += this.drot;
 
@@ -69,12 +72,12 @@ export default function PetalsAnimation() {
         ctx.globalAlpha = this.alpha;
         ctx.fillStyle = this.color;
         ctx.beginPath();
-        ctx.ellipse(0, 0, this.r, this.r * 0.55, 0, 0, Math.PI * 2);
+        ctx.ellipse(0, 0, this.r, this.r * 0.55, 0, 0, Math.PI * 2); // craete shape of petals
         ctx.fill();
         ctx.restore();
       }
     }
-
+//start Animation before impotant setup
     function init() {
       resize();
       petals = Array.from({ length: COUNT }, () => new Petal());
@@ -88,7 +91,7 @@ export default function PetalsAnimation() {
         petal.draw();
       });
 
-      animationId = requestAnimationFrame(animate);
+      animationId = requestAnimationFrame(animate); //JavaScript browser API
     }
 
     function handleVisibility() {
