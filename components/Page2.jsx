@@ -1,6 +1,6 @@
 
 "use client";
-
+import ScrollReveal from "./ScrollReveal";
 import { useEffect, useRef, useState } from "react";
 
 export default function Page2() {
@@ -274,23 +274,25 @@ export default function Page2() {
   return (
     <section id="scratch-reveal-section">
       {/* Heading */}
-      <div className="page2-heading text-center reveal revealed">
+      <div className="page2-heading text-center">
 
-        <span className="section-label">
-          Save The Date
-        </span>
+  <ScrollReveal animation="fadeUp">
+    <span className="section-label">Save The Date</span>
+  </ScrollReveal>
 
-        <h2 className="section-heading">
-          Reveal Our
-          <br />
-          Big Day
-        </h2>
+  <ScrollReveal animation="fadeUp" delay={0.2}>
+    <h2 className="section-heading">
+      Reveal Our
+      <br />
+      Big Day
+    </h2>
+  </ScrollReveal>
 
-        <p className="reveal reveal-delay-2 mt-4 revealed page2-subtitle">
-          Scratch the hearts to reveal
-        </p>
+  <ScrollReveal animation="zoom" delay={0.4}>
+    <p className="mt-4 page2-subtitle">Scratch the hearts to reveal</p>
+  </ScrollReveal>
 
-      </div>
+</div>
 
       {/* Three Scratch Hearts */}
       <div className="hearts-row reveal reveal-delay-2 revealed">

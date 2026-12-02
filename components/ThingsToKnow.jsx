@@ -1,13 +1,7 @@
-
 "use client";
 
-
-import {
-  Shirt,
-  CarFront,
-  MapPin,
-  Camera
-} from "lucide-react";
+import { Shirt, CarFront, MapPin, Camera } from "lucide-react";
+import ScrollReveal from "./ScrollReveal";
 
 const tips = [
   {
@@ -45,33 +39,36 @@ export default function ThingsToKnow() {
     <section className="things-section" id="things-to-know">
 
       <div className="things-heading">
-        <span className="things-label">A LITTLE NOTE</span>
+        <ScrollReveal animation="fadeDown">
+          <span className="things-label">A LITTLE NOTE</span>
+        </ScrollReveal>
 
-        <h2>Things to Know</h2>
+        <ScrollReveal animation="fadeUp" delay={0.15}>
+          <h2>Things to Know</h2>
+        </ScrollReveal>
 
-        <p>
-          A few little details to make your celebration
-          experience even more special.
-        </p>
+        <ScrollReveal animation="fadeUp" delay={0.3}>
+          <p>
+            A few little details to make your celebration
+            experience even more special.
+          </p>
+        </ScrollReveal>
       </div>
 
       <div className="things-grid">
         {tips.map((tip, index) => (
-          <div className="things-card" key={index}>
-
-            <div className="things-icon">
-              {tip.icon}
+          <ScrollReveal
+            key={index}
+            animation="zoom"
+            delay={(index % 2) * 0.15}
+          >
+            <div className="things-card">
+              <div className="things-icon">{tip.icon}</div>
+              <h3>{tip.title}</h3>
+              <p>{tip.description}</p>
+              <span className="things-detail">{tip.detail}</span>
             </div>
-
-            <h3>{tip.title}</h3>
-
-            <p>{tip.description}</p>
-
-            <span className="things-detail">
-              {tip.detail}
-            </span>
-
-          </div>
+          </ScrollReveal>
         ))}
       </div>
 

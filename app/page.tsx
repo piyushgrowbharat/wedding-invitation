@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useRef } from "react";
+import { useState, useRef, Suspense } from "react";
 
 import EntryGate from "@/components/EntryGate";
 import HeroCard from "@/components/page1Cover";
@@ -13,7 +13,6 @@ import Page5RSVP from "@/components/Page5RSVP";
 import Pagefooter from "@/components/Pagefooter";
 import PetalsAnimation from "@/components/patelsAnimation";
 import AudioButton from "@/components/AudioButton";
-import ScrollReveal from "@/components/ScrollReveal";
 
 export default function Home() {
   const [isOpened, setIsOpened] = useState(false);
@@ -56,44 +55,30 @@ export default function Home() {
       </audio>
 
       {!isOpened ? (
-  <EntryGate
-    onStartMusic={startMusic}
-    onOpen={() => setIsOpened(true)}
-  />
-) : (
-  <div className="main-page-fade">
-    <PetalsAnimation />
-   <ScrollReveal>
-  <HeroCard />
-</ScrollReveal>
+        <EntryGate
+          onStartMusic={startMusic}
+          onOpen={() => setIsOpened(true)}
+        />
+      ) : (
+        <div className="main-page-fade">
+          <PetalsAnimation />
 
-<ScrollReveal>
-  <GuestMessage />
-</ScrollReveal>
+          <HeroCard />
 
-<ScrollReveal>
-  <Page2 />
-</ScrollReveal>
+          <Suspense fallback={null}>
+            <GuestMessage />
+          </Suspense>
 
-<ScrollReveal>
-  <Page3Moment />
-</ScrollReveal>
+          <Page2 />
+          <Page3Moment />
+          <Page4Ceremonies />
+          <ThingsToKnow />
+          <Page5RSVP />
+          <Pagefooter />
 
-<ScrollReveal>
-  <Page4Ceremonies />
-</ScrollReveal>
-
-<ScrollReveal>
-  <ThingsToKnow />
-</ScrollReveal>
-
-<ScrollReveal>
-  <Page5RSVP />
-</ScrollReveal>
-    <Pagefooter />
-    <AudioButton isPlaying={isPlaying} onToggle={toggleMusic} />
-  </div>
-)}
+          <AudioButton isPlaying={isPlaying} onToggle={toggleMusic} />
+        </div>
+      )}
     </main>
   );
 }
