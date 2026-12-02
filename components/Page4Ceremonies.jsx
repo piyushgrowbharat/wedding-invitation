@@ -4,28 +4,26 @@ import ScrollReveal from "./ScrollReveal";
 import LazyVideo from "./LazyVideo";
 
 
-const BASE =
-  "https://pub-1953a6673e864f3488c645252f75de98.r2.dev/April/Tejaswini%20%26%20Sourabh/";
 
 const events = [
   {
     date: "07th May, 2026",
     title: "Sangeet",
-    video: "215.mp4",
+    video: "sangeet_ceremony.mp4",
     venue: "Woodrose Banquets and Hotel, Belagavi",
     map: "https://maps.google.com/?q=Woodrose+Banquets+and+Hotel,+Belagavi",
   },
   {
     date: "08th May, 2026",
     title: "Marriage",
-    video: "216.mp4",
+    video: "wedding_ceremony.mp4",
     venue: "Woodrose Banquets and Hotel, Belagavi",
     map: "https://maps.google.com/?q=Woodrose+Banquets+and+Hotel,+Belagavi",
   },
   {
     date: "10th May, 2026",
     title: "Reception",
-    video: "217.mp4",
+    video: "reception.mp4",
     venue: "Mayur Belgaum Presidency Hotel & Spa, Belagavi",
     map: "https://maps.google.com/?q=Mayur+Belgaum+Presidency+Hotel+%26+Spa,+Belagavi",
   },
@@ -85,8 +83,11 @@ export default function Page4Ceremonies() {
             >
               <div className="event-video-wrap unlocked">
                 <video autoPlay muted loop playsInline>
-                  <source src={BASE + ev.video} type="video/mp4" />
-                </video>
+  <source
+    src={`/videos/${ev.video}`}
+    type="video/mp4"
+  />
+</video>
               </div>
             </ScrollReveal>
 

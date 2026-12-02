@@ -43,7 +43,7 @@ export default function Page3Moments() {
       <ScrollReveal animation="fadeUp" delay={0.1}>
         <div className="memories-frame">
           <div className="memories-inner">
-            <LazyVideo src="https://pub-1953a6673e864f3488c645252f75de98.r2.dev/April/Tejaswini%20%26%20Sourabh/Tejaswini%20%26%20Sourabh%20%20Swiper%20video%20(1).mp4" />
+            <LazyVideo src="/videos/Tejaswini & Sourabh.mp4" />
           </div>
         </div>
       </ScrollReveal>

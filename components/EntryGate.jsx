@@ -2,8 +2,7 @@
 
 import { useState, useRef } from "react";
 
-const ENTRY_VIDEO =
-  "https://pub-1953a6673e864f3488c645252f75de98.r2.dev/April/Tejaswini%20%26%20Sourabh/Entry%20Video%20Best%20Wedding%20Invite%20(24).mp4";
+const ENTRY_VIDEO = "/videos/entry-video.mp4";
 
 export default function EntryGate({ onOpen, onStartMusic }) {
   const [opening, setOpening] = useState(false);

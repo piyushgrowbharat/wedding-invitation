@@ -12,8 +12,8 @@ export default function HeroCard() {
         playsInline
       >
         <source
-          src="https://pub-1953a6673e864f3488c645252f75de98.r2.dev/common-assets/Background.mp4"
-          type="video/mp4"
+           src="/videos/Background_page1.mp4"
+    type="video/mp4"
         />
       </video>
 
