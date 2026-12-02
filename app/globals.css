@@ -456,14 +456,18 @@
 
 .memories-inner {
   width: 100%;
+  aspect-ratio: 9 / 14;       /* Page4 jevu j */
+  max-height: 70vh;
   overflow: hidden;
   border-radius: 10px;
+  background: #f3e3d8;
+  contain: paint;
 }
 
 .memories-inner video {
   display: block;
   width: 100%;
-  height: auto;
+  height: 100%;
   object-fit: cover;
 }
 
@@ -475,7 +479,18 @@
   color: var(--gold);
    margin: 28px 0 16px;
 }
+@media (max-width: 600px) {
+  .memories-frame {
+    width: 82%;               /* Page4 video jetlo j */
+    padding: 8px;
+    box-shadow: 0 6px 18px -8px rgba(92, 34, 51, 0.2);
+  }
 
+  .memories-inner {
+    aspect-ratio: 4 / 5;
+    max-height: 48vh;
+  }
+}
 /* =========================================
    PAGE 4 – SACRED CEREMONIES  (Page4Ceremonies.jsx)
 ========================================= */
@@ -945,7 +960,8 @@
 }
 
 .things-heading h2 {
-  font-family: "Great Vibes", cursive;
+      font-family: Pinyon Script, cursive;
+
   font-size: clamp(45px, 7vw, 68px);
   font-weight: 400;
   color: #8d3449;
@@ -953,7 +969,7 @@
 }
 
 .things-heading p {
-  font-family: serif;
+    font-family: Cormorant Garamond, serif;
   font-size: 16px;
   line-height: 1.8;
   color: #755b50;
@@ -1003,15 +1019,16 @@
 }
 
 .things-card h3 {
-  font-family: serif;
-  font-size: 23px;
-  font-weight: 400;
-  color: #8d3449;
-  margin-bottom: 15px;
+font-family: Cormorant Garamond, serif;
+  display: block;
+  font-size: 11px;
+  letter-spacing: 5px;
+  color: #b58a45;
+  margin-bottom: 18px;
 }
 
 .things-card p {
-  font-family: serif;
+font-family: Cormorant Garamond, serif;
   font-size: 15px;
   line-height: 1.8;
   color: #755b50;
@@ -1071,7 +1088,7 @@
 }
 
 .footer-thankyou-title {
-  font-family: "Great Vibes", cursive;
+font-family: "Pinyon Script", cursive;
   font-size: clamp(55px, 9vw, 85px);
   font-weight: 400;
   line-height: 1.2;
@@ -1090,7 +1107,7 @@
 
 .footer-blessing {
   display: block;
-  font-family: "Great Vibes", cursive;
+font-family: Cormorant Garamond, serif;
   font-size: 29px;
   color: #e8c07a;
 }
@@ -1101,7 +1118,7 @@
 
 .footer-couple-name {
   display: block;
-  font-family: "Great Vibes", cursive;
+font-family: "Pinyon Script", cursive;
   font-size: clamp(65px, 12vw, 110px);
   line-height: 0.95;
   font-weight: 400;

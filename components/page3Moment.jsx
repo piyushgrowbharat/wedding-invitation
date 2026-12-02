@@ -1,6 +1,7 @@
 "use client";
 
 import ScrollReveal from "./ScrollReveal";
+import LazyVideo from "./LazyVideo";
 
 export default function Page3Moments() {
   return (
@@ -11,7 +12,7 @@ export default function Page3Moments() {
           <span className="section-label">A Glimpse of Us</span>
         </ScrollReveal>
 
-        <ScrollReveal animation="fadeUp" delay={0.2}>
+        <ScrollReveal animation="fadeUp" delay={0.15}>
           <h2
             className="section-heading"
             style={{ color: "var(--terracotta)" }}
@@ -22,7 +23,7 @@ export default function Page3Moments() {
           </h2>
         </ScrollReveal>
 
-        <ScrollReveal animation="zoom" delay={0.4}>
+        <ScrollReveal animation="zoom" delay={0.3}>
           <div className="ornament mt-4">
             <div className="ornament-line rev"></div>
             <svg
@@ -39,20 +40,15 @@ export default function Page3Moments() {
         </ScrollReveal>
       </div>
 
-      <ScrollReveal animation="zoom" delay={0.2} duration={1.4}>
+      <ScrollReveal animation="fadeUp" delay={0.1}>
         <div className="memories-frame">
           <div className="memories-inner">
-            <video autoPlay loop muted playsInline>
-              <source
-                src="https://pub-1953a6673e864f3488c645252f75de98.r2.dev/April/Tejaswini%20%26%20Sourabh/Tejaswini%20%26%20Sourabh%20%20Swiper%20video%20(1).mp4"
-                type="video/mp4"
-              />
-            </video>
+            <LazyVideo src="https://pub-1953a6673e864f3488c645252f75de98.r2.dev/April/Tejaswini%20%26%20Sourabh/Tejaswini%20%26%20Sourabh%20%20Swiper%20video%20(1).mp4" />
           </div>
         </div>
       </ScrollReveal>
 
-      <ScrollReveal animation="fadeUp" delay={0.2}>
+      <ScrollReveal animation="fadeUp" delay={0.15}>
         <p className="text-center mt-8 moments-caption">
           A moment captured in time, forever in our hearts
         </p>
