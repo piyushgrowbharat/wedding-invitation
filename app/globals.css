@@ -491,6 +491,7 @@
   max-width: 420px;
   width: 100%;
   margin: 0 auto 4rem;
+  padding: 0 16px;              /* mobile ma side gap */
   font-family: 'Cormorant Garamond', Georgia, serif;
 }
 
@@ -511,15 +512,19 @@
 
 .event-video-wrap {
   width: 100%;
+  aspect-ratio: 9 / 14;         /* fixed 550px ni jagya e */
+  max-height: 70vh;
   overflow: hidden;
   border-radius: 12px;
   box-shadow: var(--shadow-warm);
+  background: #f3e3d8;          /* video load thay tya sudhi */
+  contain: paint;
 }
 
 .event-video-wrap video {
   object-fit: cover;
   width: 100%;
-  height: 550px;
+  height: 100%;
   display: block;
 }
 
@@ -574,7 +579,34 @@
   background: var(--terracotta);
   border-radius: 50%;
 }
+@media (max-width: 600px) {
+  #ceremonies-section { padding: 48px 0; }
 
+  .event-block {
+    margin-bottom: 2rem;
+    padding: 0 18px;
+  }
+
+  .event-title { font-size: 32px; }
+  .event-subtitle { font-size: 14px; }
+
+  /* Video nano ane centered */
+  .event-video-wrap {
+    width: 82%;
+    margin: 0 auto;
+    aspect-ratio: 4 / 5;       /* pehla 9/13 hatu, have ochhi height */
+    max-height: 48vh;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px -8px rgba(92, 34, 51, 0.2);
+  }
+
+  .event-venue-card {
+    margin-top: 14px;
+    padding: 14px;
+  }
+  .event-venue-name { font-size: 15px; line-height: 1.4; margin-bottom: 12px; }
+  .event-dir-btn { padding: 8px 18px; font-size: 13px; }
+}
 /* =========================================
    PAGE 5 – RSVP  (Page5RSVP.jsx)
 ========================================= */
