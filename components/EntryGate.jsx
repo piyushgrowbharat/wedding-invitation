@@ -2,7 +2,7 @@
 
 import { useState, useRef } from "react";
 
-const ENTRY_VIDEO = "/videos/entry-video.mp4";
+const ENTRY_VIDEO = "/videos/EntryGate_video.mp4";
 
 export default function EntryGate({ onOpen, onStartMusic }) {
   const [opening, setOpening] = useState(false);
